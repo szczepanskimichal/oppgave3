@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="no">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rabatt Kalkulator</title>
+</head>
+
+<body>
+
+    <h1>Rabatt Kalkulator</h1>
+        <form id="discountForm">
+            <label for="price">Pris:</label>
+            <input type="number" id="price" placeholder="Skriv inn pris" required>
+
+            <label for="discountType">Velg rabattype:</label>
+            <select id="discountType">
+                <option value="fixed">50 kr rabatt</option>
+                <option value="percent">20 % rabatt</option>
+                <option value="percentWithMax">40% rabatt, men maks. rabatt 100kr</option>
+            </select>
+
+            <label for="discountValue">Rabattverdi:</label>
+            <input type="number" id="discountValue" placeholder="Rabattverdi" required>
+
+            <label for="discountMax">Maks rabatt (jeśli dotyczy):</label>
+            <input type="number" id="discountMax" placeholder="Maks rabatt">
+
+            <button type="submit">Beregn pris</button>
+        </form>
+
+        <div id="result"></div>
+
+    <script src="js/simpleDiscount.js"></script>
+
+        <!-- const percentDiscount = price => price * 0.8; // 20% rabatt
+        const fixedDiscount = price => price - 50; // Fast 50kr rabatt
+        const percentDiscountWithMax = price => Math.max(price * 0.6, price - 100); // 40% rabatt, men maks. rabatt 100kr -->
+    </script>
+
+</body>
+
+</html>
